@@ -1,0 +1,20 @@
+# Direct requirements. requirements.txt also pins every resolved transitive dependency.
+# Windows x64, Python 3.11. The launch script never installs or downloads anything.
+fastapi==0.115.14
+uvicorn==0.34.3
+python-multipart==0.0.20
+pydantic==2.11.7
+numpy==1.26.4
+soundfile==0.13.1
+torch==2.8.0
+torchaudio==2.8.0
+funasr==1.4.14
+qwen-tts==0.1.1
+transformers==4.57.3
+accelerate==1.12.0
+huggingface-hub==0.36.0
+modelscope==1.33.0
+gradio==5.49.1
+librosa==0.11.0
+faster-whisper==1.2.1
+httpx==0.28.1

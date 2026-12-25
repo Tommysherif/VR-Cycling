@@ -1,0 +1,26 @@
+# VR-Cycling upload copy (public repository)
+
+# Only these are published. Everything else in this folder stays local.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/Tools/
+/docs/images/09-rider.jpg
+
+# Local AI runtimes and weights
+/Tools/OfflineAI/.venv/
+/Tools/OfflineAI/.test-venv/
+/Tools/OfflineAI/models/
+/Tools/Ollama/runtime/
+/Tools/Ollama/models/
+/Tools/Ollama/downloads/
+/Tools/Ollama/logs/
+__pycache__/
+*.pyc
+*.pid
+*.log
+*.glb
