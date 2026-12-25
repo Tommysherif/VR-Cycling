@@ -37,10 +37,10 @@ The in-game pictures come from desktop simulation.
 
 ## 演变过程 / How it evolved
 
-| 2025.03 | 2026.12.04 | 2026.12.15 |
+| 早期版本 / Early version | AI 陪骑 / AI companions | 现在的版本 / Current version |
 |---|---|---|
-| ![早期版本](docs/images/07-early-version-2025-03.jpg) | ![AI 陪骑](docs/images/08-ai-companions.jpg) | ![现在的版本](docs/images/02-lighthouse-coast.jpg) |
-| 一条测试赛道，接入实车和心率数据<br>One test track with live bike and heart-rate data | AI 陪骑，骑行中可以对话<br>AI companions you can talk to | 五条完整路线<br>Five full routes |
+| ![早期版本](docs/images/07-early-version.jpg) | ![AI 陪骑](docs/images/08-ai-companions.jpg) | ![现在的版本](docs/images/02-lighthouse-coast.jpg) |
+| 一条测试赛道，接入实车和心率数据<br>One test track with live bike and heart-rate data | 陪你一起骑，途中可以对话<br>They ride with you, and you can talk on the way | 五条完整路线<br>Five full routes |
 
 ## 操作 / Controls
 
